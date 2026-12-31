@@ -3,9 +3,9 @@
 - **Mã đề:** 07
 - **Họ tên:** Phạm Vũ Tuấn Kiệt
 - **Lớp:** CNTT2
-- **Link repository:**
+- **Link repository:** https://github.com/slendynew34/CNTT2_GDWeb_H01/blob/main/bai_lam_pha1.md
 - **Hệ điều hành (Windows/macOS):** Window
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục tochanh. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 

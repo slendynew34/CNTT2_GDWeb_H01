@@ -3,7 +3,7 @@
 - **Mã đề:** 07
 - **Họ tên:** Phạm Vũ Tuấn Kiệt
 - **Lớp:** CNTT2
-- **Link repository:**
+- **Link repository:** https://github.com/slendynew34/CNTT2_GDWeb_H01/blob/main/bai_lam_pha2.md
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://chatgpt.com/share/6b35c47b-4ea8-83ec-846d-888a4a91ca9f
 
